@@ -1,0 +1,197 @@
+device: cuda | train/test clips: 3360 840
+[teacher a] epoch 1/30 test acc 46.90
+[teacher a] epoch 2/30 test acc 51.43
+[teacher a] epoch 3/30 test acc 53.69
+[teacher a] epoch 4/30 test acc 43.93
+[teacher a] epoch 5/30 test acc 50.24
+[teacher a] epoch 6/30 test acc 42.74
+[teacher a] epoch 7/30 test acc 56.43
+[teacher a] epoch 8/30 test acc 33.10
+[teacher a] epoch 9/30 test acc 48.69
+[teacher a] epoch 10/30 test acc 52.38
+[teacher a] epoch 11/30 test acc 51.55
+[teacher a] epoch 12/30 test acc 53.10
+[teacher a] epoch 13/30 test acc 54.52
+[teacher a] epoch 14/30 test acc 45.00
+[teacher a] epoch 15/30 test acc 57.38
+[teacher a] epoch 16/30 test acc 54.17
+[teacher a] epoch 17/30 test acc 52.38
+[teacher a] epoch 18/30 test acc 54.40
+[teacher a] epoch 19/30 test acc 57.86
+[teacher a] epoch 20/30 test acc 59.76
+[teacher a] epoch 21/30 test acc 61.55
+[teacher a] epoch 22/30 test acc 60.00
+[teacher a] epoch 23/30 test acc 60.00
+[teacher a] epoch 24/30 test acc 58.21
+[teacher a] epoch 25/30 test acc 55.83
+[teacher a] epoch 26/30 test acc 58.33
+[teacher a] epoch 27/30 test acc 59.76
+[teacher a] epoch 28/30 test acc 60.48
+[teacher a] epoch 29/30 test acc 57.26
+[teacher a] epoch 30/30 test acc 60.00
+[teacher v] epoch 1/30 test acc 16.67
+[teacher v] epoch 2/30 test acc 21.07
+[teacher v] epoch 3/30 test acc 22.02
+[teacher v] epoch 4/30 test acc 22.26
+[teacher v] epoch 5/30 test acc 26.31
+[teacher v] epoch 6/30 test acc 32.26
+[teacher v] epoch 7/30 test acc 26.90
+[teacher v] epoch 8/30 test acc 35.12
+[teacher v] epoch 9/30 test acc 36.31
+[teacher v] epoch 10/30 test acc 40.60
+[teacher v] epoch 11/30 test acc 44.88
+[teacher v] epoch 12/30 test acc 45.95
+[teacher v] epoch 13/30 test acc 41.31
+[teacher v] epoch 14/30 test acc 44.29
+[teacher v] epoch 15/30 test acc 47.14
+[teacher v] epoch 16/30 test acc 45.60
+[teacher v] epoch 17/30 test acc 50.24
+[teacher v] epoch 18/30 test acc 49.29
+[teacher v] epoch 19/30 test acc 50.60
+[teacher v] epoch 20/30 test acc 50.00
+[teacher v] epoch 21/30 test acc 51.31
+[teacher v] epoch 22/30 test acc 47.38
+[teacher v] epoch 23/30 test acc 48.57
+[teacher v] epoch 24/30 test acc 46.43
+[teacher v] epoch 25/30 test acc 49.76
+[teacher v] epoch 26/30 test acc 51.43
+[teacher v] epoch 27/30 test acc 51.07
+[teacher v] epoch 28/30 test acc 51.31
+[teacher v] epoch 29/30 test acc 47.62
+[teacher v] epoch 30/30 test acc 51.55
+[joint] epoch 1/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 25.12, 'a': 25.0, 'v': 16.79}
+[joint] epoch 2/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 44.64, 'a': 33.81, 'v': 17.74}
+[joint] epoch 3/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 49.64, 'a': 47.62, 'v': 16.9}
+[joint] epoch 4/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 54.64, 'a': 45.0, 'v': 22.86}
+[joint] epoch 5/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 52.86, 'a': 50.0, 'v': 25.36}
+[joint] epoch 6/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 58.21, 'a': 55.36, 'v': 24.29}
+[joint] epoch 7/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 58.33, 'a': 49.29, 'v': 26.31}
+[joint] epoch 8/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 58.93, 'a': 56.9, 'v': 23.81}
+[joint] epoch 9/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 42.14, 'a': 40.0, 'v': 28.57}
+[joint] epoch 10/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 58.45, 'a': 51.19, 'v': 28.57}
+[joint] epoch 11/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 60.71, 'a': 53.33, 'v': 28.21}
+[joint] epoch 12/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 61.55, 'a': 50.83, 'v': 29.64}
+[joint] epoch 13/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 64.64, 'a': 54.52, 'v': 28.45}
+[joint] epoch 14/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 59.52, 'a': 46.67, 'v': 28.21}
+[joint] epoch 15/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 56.43, 'a': 50.95, 'v': 30.6}
+[joint] epoch 16/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 66.55, 'a': 55.12, 'v': 30.71}
+[joint] epoch 17/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 65.24, 'a': 57.02, 'v': 30.36}
+[joint] epoch 18/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 67.98, 'a': 59.88, 'v': 31.9}
+[joint] epoch 19/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 63.69, 'a': 54.05, 'v': 31.31}
+[joint] epoch 20/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 48.93, 'a': 39.76, 'v': 32.02}
+[joint] epoch 21/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 61.9, 'a': 53.33, 'v': 33.1}
+[joint] epoch 22/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 64.88, 'a': 55.24, 'v': 31.07}
+[joint] epoch 23/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 69.29, 'a': 61.9, 'v': 30.12}
+[joint] epoch 24/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 68.57, 'a': 55.0, 'v': 33.93}
+[joint] epoch 25/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 69.52, 'a': 58.93, 'v': 32.38}
+[joint] epoch 26/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 63.45, 'a': 56.43, 'v': 33.21}
+[joint] epoch 27/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 67.62, 'a': 57.26, 'v': 31.79}
+[joint] epoch 28/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 67.98, 'a': 57.86, 'v': 30.24}
+[joint] epoch 29/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 66.43, 'a': 53.93, 'v': 32.74}
+[joint] epoch 30/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 70.6, 'a': 56.67, 'v': 34.05}
+[joint] epoch 31/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 68.45, 'a': 60.12, 'v': 33.21}
+[joint] epoch 32/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 71.79, 'a': 59.88, 'v': 34.17}
+[joint] epoch 33/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 71.31, 'a': 58.81, 'v': 35.24}
+[joint] epoch 34/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 71.19, 'a': 60.6, 'v': 35.0}
+[joint] epoch 35/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 71.67, 'a': 60.24, 'v': 34.76}
+[joint] epoch 36/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 70.6, 'a': 60.83, 'v': 34.05}
+[joint] epoch 37/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 72.02, 'a': 59.64, 'v': 33.33}
+[joint] epoch 38/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 72.26, 'a': 60.71, 'v': 33.1}
+[joint] epoch 39/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 71.79, 'a': 60.24, 'v': 33.81}
+[joint] epoch 40/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 71.19, 'a': 59.29, 'v': 33.69}
+[joint] epoch 41/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 72.62, 'a': 60.71, 'v': 34.05}
+[joint] epoch 42/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 72.38, 'a': 60.12, 'v': 33.93}
+[joint] epoch 43/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.81, 'a': 61.79, 'v': 34.05}
+[joint] epoch 44/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.21, 'a': 60.36, 'v': 33.93}
+[joint] epoch 45/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.1, 'a': 60.95, 'v': 34.64}
+[joint] epoch 46/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.1, 'a': 61.07, 'v': 34.4}
+[joint] epoch 47/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 72.62, 'a': 60.95, 'v': 33.93}
+[joint] epoch 48/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.45, 'a': 63.21, 'v': 33.93}
+[joint] epoch 49/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.81, 'a': 60.83, 'v': 35.12}
+[joint] epoch 50/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 72.38, 'a': 60.48, 'v': 34.88}
+[joint] epoch 51/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.69, 'a': 61.55, 'v': 35.0}
+[joint] epoch 52/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.33, 'a': 61.9, 'v': 34.88}
+[joint] epoch 53/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.69, 'a': 61.79, 'v': 35.0}
+[joint] epoch 54/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.33, 'a': 60.95, 'v': 35.24}
+[joint] epoch 55/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.69, 'a': 61.67, 'v': 35.0}
+[joint] epoch 56/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.93, 'a': 62.02, 'v': 34.17}
+[joint] epoch 57/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 74.17, 'a': 62.26, 'v': 33.93}
+[joint] epoch 58/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 74.29, 'a': 61.07, 'v': 33.45}
+[joint] epoch 59/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 73.81, 'a': 61.67, 'v': 35.0}
+[joint] epoch 60/60 kappa={'a': 1.0, 'v': 1.0} test acc {'fused': 74.05, 'a': 61.55, 'v': 33.33}
+teacher confidence rho: {'a': 0.984, 'v': 0.878} weakest first: ['v', 'a']
+[g2d] epoch 1/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 32.74, 'a': 32.5, 'v': 16.9}
+[g2d] epoch 2/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 31.79, 'a': 35.12, 'v': 16.67}
+[g2d] epoch 3/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 25.0, 'a': 21.55, 'v': 16.67}
+[g2d] epoch 4/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 28.33, 'a': 27.5, 'v': 16.67}
+[g2d] epoch 5/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 37.74, 'a': 38.1, 'v': 16.19}
+[g2d] epoch 6/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 30.24, 'a': 29.4, 'v': 15.12}
+[g2d] epoch 7/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 33.1, 'a': 35.24, 'v': 15.71}
+[g2d] epoch 8/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 32.02, 'a': 32.62, 'v': 17.38}
+[g2d] epoch 9/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 36.79, 'a': 35.48, 'v': 16.19}
+[g2d] epoch 10/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 28.93, 'a': 27.26, 'v': 16.9}
+[g2d] epoch 11/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 37.98, 'a': 35.83, 'v': 20.36}
+[g2d] epoch 12/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 34.05, 'a': 30.24, 'v': 20.0}
+[g2d] epoch 13/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 35.48, 'a': 34.17, 'v': 25.71}
+[g2d] epoch 14/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 42.74, 'a': 39.05, 'v': 26.55}
+[g2d] epoch 15/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 42.02, 'a': 34.88, 'v': 25.24}
+[g2d] epoch 16/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 36.55, 'a': 30.71, 'v': 25.0}
+[g2d] epoch 17/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 39.05, 'a': 30.36, 'v': 29.17}
+[g2d] epoch 18/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 41.43, 'a': 33.45, 'v': 29.88}
+[g2d] epoch 19/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 42.62, 'a': 31.79, 'v': 30.71}
+[g2d] epoch 20/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 45.0, 'a': 34.05, 'v': 31.55}
+[g2d] epoch 21/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 37.02, 'a': 27.74, 'v': 32.86}
+[g2d] epoch 22/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 46.19, 'a': 34.17, 'v': 36.19}
+[g2d] epoch 23/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 50.95, 'a': 32.26, 'v': 34.52}
+[g2d] epoch 24/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 47.02, 'a': 33.93, 'v': 35.24}
+[g2d] epoch 25/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 50.12, 'a': 34.88, 'v': 34.05}
+[g2d] epoch 26/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 45.83, 'a': 32.38, 'v': 38.21}
+[g2d] epoch 27/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 52.98, 'a': 37.5, 'v': 35.95}
+[g2d] epoch 28/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 47.14, 'a': 32.02, 'v': 34.52}
+[g2d] epoch 29/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 44.29, 'a': 29.4, 'v': 38.1}
+[g2d] epoch 30/60 kappa={'v': 1.0, 'a': 0.0} test acc {'fused': 41.07, 'a': 25.48, 'v': 39.52}
+[g2d] epoch 31/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 48.45, 'a': 36.55, 'v': 36.43}
+[g2d] epoch 32/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 53.81, 'a': 32.14, 'v': 37.02}
+[g2d] epoch 33/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 58.33, 'a': 38.93, 'v': 40.83}
+[g2d] epoch 34/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 57.74, 'a': 38.93, 'v': 38.45}
+[g2d] epoch 35/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 66.67, 'a': 50.24, 'v': 41.43}
+[g2d] epoch 36/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 58.93, 'a': 42.5, 'v': 40.71}
+[g2d] epoch 37/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 62.74, 'a': 38.21, 'v': 41.31}
+[g2d] epoch 38/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.48, 'a': 47.74, 'v': 42.5}
+[g2d] epoch 39/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.83, 'a': 50.12, 'v': 42.14}
+[g2d] epoch 40/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 67.26, 'a': 49.64, 'v': 44.4}
+[g2d] epoch 41/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.0, 'a': 54.17, 'v': 42.38}
+[g2d] epoch 42/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 67.98, 'a': 50.95, 'v': 44.52}
+[g2d] epoch 43/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.95, 'a': 46.79, 'v': 44.4}
+[g2d] epoch 44/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 67.26, 'a': 50.0, 'v': 44.05}
+[g2d] epoch 45/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.95, 'a': 50.12, 'v': 45.12}
+[g2d] epoch 46/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.24, 'a': 48.45, 'v': 44.4}
+[g2d] epoch 47/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 67.62, 'a': 53.93, 'v': 45.12}
+[g2d] epoch 48/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 66.79, 'a': 51.31, 'v': 43.21}
+[g2d] epoch 49/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.0, 'a': 47.02, 'v': 45.48}
+[g2d] epoch 50/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 62.86, 'a': 48.81, 'v': 45.0}
+[g2d] epoch 51/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 66.19, 'a': 51.79, 'v': 45.95}
+[g2d] epoch 52/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 66.55, 'a': 50.6, 'v': 45.83}
+[g2d] epoch 53/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 66.55, 'a': 50.95, 'v': 46.55}
+[g2d] epoch 54/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.0, 'a': 50.24, 'v': 45.24}
+[g2d] epoch 55/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 65.36, 'a': 51.79, 'v': 45.95}
+[g2d] epoch 56/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 64.17, 'a': 50.71, 'v': 46.19}
+[g2d] epoch 57/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 64.29, 'a': 47.98, 'v': 45.95}
+[g2d] epoch 58/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 66.9, 'a': 50.83, 'v': 44.88}
+[g2d] epoch 59/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 66.43, 'a': 54.52, 'v': 46.31}
+[g2d] epoch 60/60 kappa={'v': 1.0, 'a': 1.0} test acc {'fused': 63.93, 'a': 50.48, 'v': 44.76}
+{
+  "teacher_a": 60.0,
+  "teacher_v": 51.55,
+  "joint": {
+    "fused": 74.05,
+    "a": 61.55,
+    "v": 33.33
+  },
+  "g2d": {
+    "fused": 63.93,
+    "a": 50.48,
+    "v": 44.76
+  },
+  "minutes": 12.7
+}
